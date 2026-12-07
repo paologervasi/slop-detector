@@ -1,0 +1,12 @@
+<svg viewBox="0 0 150 100" width="60" height="40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="logoHandleFade" x1="95" y1="75" x2="113" y2="93" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#5B4FE8" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#5B4FE8" stop-opacity="0.2"/>
+          </linearGradient>
+        </defs>
+        <text x="0" y="76" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="78" fill="#201F1D">S</text>
+        <circle cx="76" cy="58" r="19" fill="none" stroke="#5B4FE8" stroke-width="11"/>
+        <line x1="95" y1="16" x2="95" y2="75" fill="none" stroke="#5B4FE8" stroke-width="11"/>
+        <line x1="95" y1="75" x2="113" y2="93" fill="none" stroke-width="11" stroke-linecap="round" stroke="url(#logoHandleFade)"/>
+      </svg>
